@@ -1,0 +1,58 @@
+{
+  "source": "dataset/siang.mp4",
+  "frames_read": 735,
+  "frames_processed": 735,
+  "average_fps": 102.74,
+  "total_count": 13,
+  "config": {
+    "mode": "classic",
+    "frame_width": 960,
+    "skip_frames": 0,
+    "use_clahe": false,
+    "clahe_clip_limit": 2.0,
+    "clahe_tile": [
+      8,
+      8
+    ],
+    "roi_points": [
+      [
+        0.0,
+        0.55
+      ],
+      [
+        1.0,
+        0.55
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "model_path": "D:\\YUDA\\KULIAH 5\\Citra Digital\\project-uas\\models\\yolov8n.pt",
+    "conf_threshold": 0.35,
+    "imgsz": 640,
+    "tracker_config": "bytetrack.yaml",
+    "blur_kernel": [
+      5,
+      5
+    ],
+    "mog2_history": 500,
+    "mog2_var_threshold": 16.0,
+    "binary_threshold": 200,
+    "morph_kernel": [
+      5,
+      5
+    ],
+    "morph_iterations": 2,
+    "min_contour_area": 800,
+    "warmup_frames": 30,
+    "max_distance": 60,
+    "max_disappeared": 15,
+    "line_pos": 0.8,
+    "line_points": null
+  }
+}

@@ -1,0 +1,6 @@
+timestamp,frame,track_id,kelas,arah
+3.44,86,1,mobil,masuk
+6.16,154,32,mobil,masuk
+6.24,156,57,mobil,keluar
+7.60,190,3,mobil,masuk
+11.24,281,10,mobil,masuk

@@ -1,0 +1,8 @@
+# Aplikasi
+opencv-python>=4.8
+numpy>=1.24
+ultralytics>=8.1      # YOLOv8 + ByteTrack (ikut memasang PyTorch & matplotlib)
+lap>=0.5              # dibutuhkan ByteTrack untuk linear assignment
+
+# Pembuatan laporan (laporan/build_report.py)
+python-docx>=1.1

@@ -1,0 +1,67 @@
+{
+  "source": "dataset/padat.mp4",
+  "frames_read": 328,
+  "frames_processed": 328,
+  "average_fps": 21.89,
+  "total_count": 5,
+  "config": {
+    "mode": "yolo",
+    "frame_width": 960,
+    "skip_frames": 0,
+    "use_clahe": false,
+    "clahe_clip_limit": 2.0,
+    "clahe_tile": [
+      8,
+      8
+    ],
+    "roi_points": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "model_path": "D:\\YUDA\\KULIAH 5\\Citra Digital\\project-uas\\models\\yolov8n.pt",
+    "conf_threshold": 0.35,
+    "imgsz": 640,
+    "tracker_config": "bytetrack.yaml",
+    "blur_kernel": [
+      5,
+      5
+    ],
+    "mog2_history": 500,
+    "mog2_var_threshold": 50,
+    "binary_threshold": 200,
+    "morph_kernel": [
+      5,
+      5
+    ],
+    "morph_iterations": 2,
+    "min_contour_area": 800,
+    "warmup_frames": 30,
+    "max_distance": 60,
+    "max_disappeared": 15,
+    "line_pos": 0.6,
+    "line_points": [
+      [
+        0.5,
+        1.0
+      ],
+      [
+        0.5,
+        0.55
+      ]
+    ]
+  }
+}

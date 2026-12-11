@@ -1,0 +1,6 @@
+{
+  "_petunjuk": "Isi dengan hitungan manual Anda sendiri: tonton video di dataset/ (tombol p untuk pause) dan hitung kendaraan yang melintasi garis hitung (posisi garis sama seperti di video hasil). Biarkan null bila belum dihitung. Setelah diisi jalankan: python src/evaluate.py --manual-file hasil/hitungan_manual.json lalu python laporan/build_report.py",
+  "siang": {"mobil": null, "motor": null, "bus": null, "truk": null},
+  "malam": {"mobil": null, "motor": null, "bus": null, "truk": null},
+  "padat": {"mobil": null, "motor": null, "bus": null, "truk": null}
+}

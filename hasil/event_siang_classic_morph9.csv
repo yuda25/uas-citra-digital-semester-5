@@ -1,0 +1,14 @@
+timestamp,frame,track_id,kelas,arah
+6.50,195,4,kendaraan,keluar
+6.97,209,7,kendaraan,masuk
+7.20,216,5,kendaraan,keluar
+7.87,236,8,kendaraan,keluar
+8.67,260,9,kendaraan,keluar
+9.90,297,11,kendaraan,keluar
+11.70,351,12,kendaraan,keluar
+15.53,466,14,kendaraan,masuk
+15.97,479,13,kendaraan,masuk
+16.07,482,15,kendaraan,keluar
+19.27,578,17,kendaraan,masuk
+22.60,678,20,kendaraan,keluar
+23.13,694,19,kendaraan,masuk
